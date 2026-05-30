@@ -159,4 +159,4 @@ if(carrinho.length >= 3){
 
 console.log(`TOTAL A PAGAR: ${totalAPagar}`)
 
-//// teste nova branch
+//// NOVO TESTE DIRETO NOTEBOOK

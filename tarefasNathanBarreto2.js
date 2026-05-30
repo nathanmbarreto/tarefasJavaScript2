@@ -159,4 +159,4 @@ if(carrinho.length >= 3){
 
 console.log(`TOTAL A PAGAR: ${totalAPagar}`)
 
-//// Refens do git ausdhausdh
+//// teste 34343

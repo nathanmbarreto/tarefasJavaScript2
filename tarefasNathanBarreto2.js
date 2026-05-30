@@ -159,4 +159,4 @@ if(carrinho.length >= 3){
 
 console.log(`TOTAL A PAGAR: ${totalAPagar}`)
 
-//// NOVO TESTE DIRETO NOTEBOOK 345
+//// Refens do git ausdhausdh
